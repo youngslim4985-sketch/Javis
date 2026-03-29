@@ -1,0 +1,5 @@
+{
+  "name": "Jarvis AI Operator",
+  "description": "A lightweight version of JARVIS for your SaaS with voice-to-action capabilities.",
+  "requestFramePermissions": ["microphone"]
+}
